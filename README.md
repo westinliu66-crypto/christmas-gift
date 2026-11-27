@@ -18,7 +18,8 @@ npm run build
 
 替换 `public/assets/music/bgm.mp3` 即可更换音乐；当前曲目由用户提供并确认可公开传播。浏览器要求用户交互后才允许播放。愿望只在页面内触发动画，不上传或持久保存。
 
-桌面或手机拖动场景可旋转，双指可缩放，双击可切换聚合/散开。手势面板需用户主动打开并授权摄像头；模型及 WASM 从外部地址按需加载，故在 CDN 不可达时手势识别不可用，其他交互仍可正常工作。视频在本机浏览器处理，关闭后释放摄像头。
+桌面或手机拖动场景可旋转，双指可缩放，双击可切换聚合/散开。手势面板需用户主动打开并授权摄像头；MediaPipe WASM 和官方 Hand Landmarker 模型随站点本地提供，视频推理在本机浏览器处理。MediaPipe Tasks Vision 和模型依 Apache-2.0 发布，附许可证于 `public/assets/mediapipe/LICENSE.txt`。
 
-项目使用 Vite、Three.js 和 MediaPipe Tasks Vision。GitHub Actions workflow 可在推送至 `main` 后构建并部署；仓库需启用 GitHub Pages 的 GitHub Actions 来源。当前没有已验证的线上地址、性能数据或真机测试结果。
+项目使用 Vite、Three.js 和 MediaPipe Tasks Vision。GitHub Actions workflow 在推送至 `main` 后自动构建部署。音乐使用用户提供并授权公开传播的文件。摄像头、真机兼容性与性能尚未完成全面实测。
+
 
