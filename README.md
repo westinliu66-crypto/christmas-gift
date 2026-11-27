@@ -10,7 +10,7 @@ npm run dev
 npm run build
 ```
 
-部署地址：尚未部署。仓库创建与 Pages 配置待 GitHub Connector 提供相应权限。
+在线访问：https://westinliu66-crypto.github.io/christmas-gift/ 。项目由 GitHub Actions 自动部署。
 
 ## 个性化
 
@@ -21,3 +21,4 @@ npm run build
 桌面或手机拖动场景可旋转，双指可缩放，双击可切换聚合/散开。手势面板需用户主动打开并授权摄像头；模型及 WASM 从外部地址按需加载，故在 CDN 不可达时手势识别不可用，其他交互仍可正常工作。视频在本机浏览器处理，关闭后释放摄像头。
 
 项目使用 Vite、Three.js 和 MediaPipe Tasks Vision。GitHub Actions workflow 可在推送至 `main` 后构建并部署；仓库需启用 GitHub Pages 的 GitHub Actions 来源。当前没有已验证的线上地址、性能数据或真机测试结果。
+
